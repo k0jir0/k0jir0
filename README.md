@@ -20,7 +20,6 @@ I build local-first AI systems, security platforms, model-training tools, and go
 | **Arachne** | Agent fabric | Private control plane for registering AI workers, routing tenant-scoped tasks, recording event streams, and preserving artifacts for auditability. |
 | **Artemis** | Research governance | Research-library and project-grounding system for turning evidence into governed work items, source validation, and drift reports. |
 | **Ghost** | ML platform | Local-first ML training, evaluation, registry, inference, MCP tooling, and autonomous training-agent workflows across PyTorch and TensorFlow backends. |
-| **Gymnasium** | LLM training | Hand-written PyTorch language-model lab with pretraining, SFT, reward modeling, PPO, DPO, GRPO/RLVR, evaluation, Streamlit operations, and MkDocs guides. |
 | **Helios** | Security platform | Full-stack security assurance platform covering access control, audit logs, encrypted data, browser testing, threat workflows, SBOMs, CI security gates, and ITSG-33-style evidence. |
 | **Hephaestus** | AI engineering workflow | Local-first AI engineering control plane with SQLite-backed tickets, policy-gated execution, durable attempts, board projection, REST/SSE surfaces, and replayable evidence. |
 | **Hydra** | Agentic stack | Production-oriented LLM workflow stack with model routing, multi-agent orchestration, RAG, policy-bounded tools, Qdrant memory, and Prometheus metrics. |
@@ -28,7 +27,6 @@ I build local-first AI systems, security platforms, model-training tools, and go
 | **Shield** | AI Security | Experimental Windows/Rust security controller for application admission and contained AI workflows, using native isolation, broker-held credentials, scoped task permissions, and separate publication approvals. |
 | **Spider** | Agentic AI CLI | Local-first tool-using AI agent with LangChain/LangGraph orchestration, local Qwen inference, bounded workspace tools, persistent SQLite sessions, and tool audit trails. |
 | **Sword** | AI systems learning | Learning-first AI systems stack that combines RAG, FastAPI serving, ML workflows, authentication, rate limiting, metrics, and repeatable tests. |
-| **Turbo** | Vector search | Rust and Python vector quantization/search engine with compact low-bit indexes, SIMD-aware search, stable IDs, filtering, persistence, and framework adapters. |
 
 ## How I Work
 
