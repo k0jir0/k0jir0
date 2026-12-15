@@ -1,6 +1,6 @@
 # k0jir0
 
-I’m a Montreal-based full-stack developer and quality engineer with 13+ years of experience in software testing, development and QA leadership. At Agent Research Company, I lead development of Ambrosia, a platform that helps investors weigh conflicting evidence, check risk limits and document their decisions. I’ve led QA teams of up to 33 testers across AAA games and mobile releases. At Ubisoft, I built C# and PowerShell tools that improved testing efficiency by 200% for Google Stadia releases.
+I’m a Montreal-based full-stack developer and quality engineer with 13+ years of experience in software testing, development and QA leadership. At Agent Research Company, I led development of Ambrosia, a platform that helps investors weigh conflicting evidence, check risk limits and document their decisions. I’ve led QA teams of up to 33 testers across AAA games and mobile releases. At Ubisoft, I built C# and PowerShell tools that improved testing efficiency by 200% for Google Stadia releases.
 
 My portfolio includes 13 projects spanning web applications, APIs and AI systems. Across my web, mobile and AI work, I use C#, JavaScript, TypeScript, Python, Rust, Swift, Objective-C, Java and SQL. I build applications and APIs with Next.js, Node.js, Express and FastAPI, using PostgreSQL and SQLite for relational data and Qdrant and ChromaDB for vector search.
 
